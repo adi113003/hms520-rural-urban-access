@@ -33,9 +33,6 @@ Do rural counties in the United States have poorer healthcare access than urban 
 
 **Step 5, Output:** an R Markdown/Quarto report with figures, model tables, and findings
 
-## Limitations
-Measures come from different data years (e.g., PCP data in the 2025 release are from 2021). PCP counts exclude nurse practitioners and physician assistants. Connecticut's 2023 RUCC codes use planning regions rather than legacy counties, so Connecticut may need separate handling when merging. Results describe associations, not causal effects.
-
 ## Repository Structure
 `data/raw/` (downloaded source files), `data/processed/` (cleaned, merged datasets), `R/` (scripts for cleaning, plotting, and modeling), `output/` (figures and tables), `report.Rmd` (final write-up)
 
