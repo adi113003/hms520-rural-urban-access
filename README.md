@@ -1,8 +1,5 @@
 # Rural–Urban Disparities in Healthcare Access in the United States
 
-## Team
-Adithya (solo)
-
 ## Format
 Option 3 — Data analysis using data wrangling and modeling tools in R
 
